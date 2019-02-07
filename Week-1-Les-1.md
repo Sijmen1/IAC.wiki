@@ -22,6 +22,21 @@ SOA : Alles wordt ingedeeld lost van elkaar, maar samenhangend
 
 Loose connection: Weinig verband
 
+Reddit = What you can use your time on while being here.
+
+Git= Git is een online code sharing platform
+
+Maven= Een programma voor het integreren bij projecten.
+
+Jenkins= Programma voor live testen.
+
+Continuous intigration = tot het testen
+
+Continuous delivery => tot deploy
+
+Continuous deployment= > tot en met deploy
+
+Otap = > ontwikkeling Testing Acceptatie productie
 
 ## Communicatie 
 
@@ -33,4 +48,6 @@ Weinig testRuimte, Moeilijk om onderlingen metadata te onderhouden. Beveiliging 
 
  Alles communiceert met elkaar maar werkt los van elkaar.
 
+Pom.xml=> de library import van maven.
 
+Software pipeline =>
